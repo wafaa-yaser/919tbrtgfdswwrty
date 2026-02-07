@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ديوان قبيلة الموالي 919</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&display=swap');
+
+        body {
+            background-image: url('background.png');
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            font-family: 'Amiri', serif;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* الشريط المتحرك العلوي */
+        .marquee-container {
+            width: 100%;
+            background: linear-gradient(90deg, #2c2811, #4a441c, #2c2811);
+            color: #d1c84a;
+            padding: 12px 0;
+            font-family: 'Aref Ruqaa', serif;
+            font-size: 20px;
+            border-bottom: 3px solid #d1c84a;
+            position: fixed;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .marquee-text {
+            display: inline-block;
+            white-space: nowrap;
+            animation: marquee 25s linear infinite;
+        }
+
+        @keyframes marquee {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100vw); }
+        }
+
+        /* قسم الترحيب الضخم */
+        .welcome-section {
+            animation: fadeInDown 1.5s ease-out;
+            margin-bottom: 20px;
+        }
+
+        .welcome-title {
+            font-family: 'Aref Ruqaa', serif;
+            font-size: 70px; /* حجم كبير جداً */
+            color: #d1c84a;
+            text-shadow: 4px 4px 10px rgba(0,0,0,0.8);
+            margin: 0;
+            text-align: center;
+        }
+
+        /* الشاشة الرئيسية */
+        .main-card {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(15px);
+            max-width: 850px;
+            width: 90%;
+            padding: 40px;
+            text-align: center;
+            border-radius: 60px;
+            border: 8px double #4a441c;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.6);
+            animation: fadeInUp 1.5s ease-out;
+        }
+
+        h1 {
+            font-family: 'Aref Ruqaa', serif;
+            color: #4a441c;
+            font-size: 45px;
+            margin-top: 10px;
+        }
+
+        .nav-menu {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .nav-btn {
+            position: relative;
+            background: linear-gradient(145deg, #4a441c, #2c2811);
+            color: #f1eec0;
+            text-decoration: none;
+            padding: 18px;
+            font-size: 20px;
+            font-weight: bold;
+            border-radius: 20px;
+            border: 2px solid #d1c84a;
+            transition: 0.4s;
+            overflow: hidden;
+        }
+
+        .nav-btn:hover {
+            transform: translateY(-5px);
+            background: linear-gradient(145deg, #d1c84a, #4a441c);
+            color: #fff;
+        }
+
+        .special-btn {
+            grid-column: span 2;
+            background: linear-gradient(145deg, #8e7e1c, #4a441c);
+            font-size: 24px;
+        }
+
+        /* حركات الظهور */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .footer-919 { margin-top: 30px; font-size: 30px; color: #4a441c; font-family: 'Aref Ruqaa', serif; opacity: 0.8; }
+    </style>
+</head>
+<body>
+
+    <div class="marquee-container">
+        <div class="marquee-text">
+            ⚜️ فخر قبيلة الموالي 919 ⚜️ — مرحباً بكم في الموقع الرسمي لديوان شعراء الموالي — ⚜️ عراقة التاريخ ومجد الحاضر ⚜️ — 919 —
+        </div>
+    </div>
+
+    <div>
+        <div class="welcome-section">
+            <h2 class="welcome-title">يا هلا وحياكم الله</h2>
+        </div>
+
+        <div class="main-card">
+            <h1>ديوان قبيلة الموالي</h1>
+            <p style="font-size: 20px; color: #8e7e1c; font-weight: bold;">صقور ريف حلب | رمز العزة 919</p>
+
+            <div class="nav-menu">
+                <a href="poets.html" class="nav-btn">ديوان الشعر</a>
+                <a href="poets.html" class="nav-btn">شعراء الموالي</a>
+                <a href="poets.html" class="nav-btn">ديوان شعراء الموالي</a>
+                <a href="guestbook.html" class="nav-btn">كلمة طيبة لآل الموالي</a>
+                <a href="my-page.html" class="nav-btn special-btn">صفحتي الشخصية 👤</a>
+            </div>
+
+            <div class="footer-919">919</div>
+        </div>
+    </div>
+
+</body>
+</html>
